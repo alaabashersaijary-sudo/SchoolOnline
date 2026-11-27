@@ -72,3 +72,7 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+
+## Git and GitHub Foundations Lab
+
+In this lab I practiced forking, cloning, branching, committing, pushing, and opening a pull request.
